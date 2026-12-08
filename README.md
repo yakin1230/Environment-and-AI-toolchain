@@ -71,11 +71,29 @@ Examples:
 
 ```text
 .
-├── README.md      # Project overview and setup
-├── CLAUDE.md      # Instructions for the AI assistant
-├── LICENSE        # MIT License
-└── .gitignore     # Ignores node_modules, .env, and build output
+├── assets/
+│   ├── github-commit-history.png
+│   ├── readmeUpdate.png
+│   └── readmeSC.png
+├── README.md
+├── CLAUDE.md
+├── LICENSE
+└── .gitignore
 ```
+
+## AI-Assisted Workflow Evidence
+
+### 1. Cursor AI README Review
+
+![Cursor AI README Review](assets/readmeSC.png)
+
+### 2. Cursor AI README Improvement
+
+![Updated README](assets/readmeUpdate.png)
+
+### 3. Git Commit History
+
+![GitHub Commit History](assets/github-commit-history.png)
 
 ## Project status
 
