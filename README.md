@@ -1,42 +1,90 @@
-
 # Environment and AI Toolchain
 
-## Overview
+Internship assignment: set up a local development environment and practice AI-assisted work in Cursor.
 
-This repository is created as part of my internship assignment to set up an AI-assisted development environment.
+This repository documents the toolchain (Node.js, npm, Git, GitHub, and Cursor) and the workflow used for version control and documentation. It is not an application yet.
 
-The goal is to configure the essential development tools and learn how to use AI assistants in the software development workflow.
+## Prerequisites
+
+- Node.js (LTS) and npm
+- Git
+- A GitHub account
+- [Cursor](https://cursor.com)
+
+Confirm the install with:
+
+```bash
+node -v
+npm -v
+git --version
+```
+
+## Getting started
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/yakin1230/Environment-and-AI-toolchain.git
+   cd Environment-and-AI-toolchain
+   ```
+
+2. Open the folder in Cursor.
+3. There is no app to run yet. Project instructions for the AI assistant live in `CLAUDE.md`.
 
 ## Objectives
 
-- Set up Node.js and npm.
-- Configure Git and GitHub.
-- Set up Cursor as an AI-powered code editor.
-- Follow Conventional Commits for version control.
-- Use AI assistance to review and improve project documentation.
+- Install and verify Node.js, npm, Git, and Cursor.
+- Connect the project to GitHub.
+- Use Conventional Commits for every change.
+- Use Cursor to review and improve documentation, then check the result before committing.
 
-## Technology Stack
+## Technology stack
 
-- Node.js
+- Node.js (LTS)
 - npm
-- Git
-- GitHub
+- JavaScript
+- Git and GitHub
 - Cursor IDE
 
-## Development Workflow
+## Development workflow
 
-This project follows a structured workflow:
+1. Environment setup (Node.js, npm, Git, Cursor)
+2. GitHub repository and `.gitignore`
+3. Project documentation (`README.md`, `CLAUDE.md`)
+4. Commits in Conventional Commits format
+5. AI-assisted README review, then a human pass before commit
 
-1. Environment setup
-2. GitHub repository configuration
-3. Project documentation
-4. Conventional Commits
-5. AI-assisted README review and improvement
+### Commit messages
 
-## Project Status
+Follow [Conventional Commits](https://www.conventionalcommits.org/):
 
-Currently in the initial setup phase.
+```text
+type: short description
+```
+
+Examples:
+
+- `docs: add project README`
+- `chore: add gitignore for Node.js`
+
+## Repository structure
+
+```text
+.
+├── README.md      # Project overview and setup
+├── CLAUDE.md      # Instructions for the AI assistant
+├── LICENSE        # MIT License
+└── .gitignore     # Ignores node_modules, .env, and build output
+```
+
+## Project status
+
+Initial environment setup and documentation are complete. Application code has not been added yet.
 
 ## Author
 
 Yakin Ansari
+
+## License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE).
